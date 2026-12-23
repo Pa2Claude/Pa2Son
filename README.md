@@ -17,6 +17,7 @@ Windows 10 ou 11 (64 bits), compte **Spotify Premium** obligatoire. L'installate
 - [Première ouverture, pas à pas](#première-ouverture-pas-à-pas)
 - [Écouter](#écouter)
 - [Statistiques](#statistiques)
+  - [Retrouver toutes tes années d'écoute](#retrouver-toutes-tes-années-découte)
 - [Fonds et couleurs](#fonds-et-couleurs)
 - [Le son, avec ou sans Voicemeeter](#le-son-avec-ou-sans-voicemeeter)
 - [Raccourcis clavier](#raccourcis-clavier)
@@ -95,10 +96,10 @@ Ouvre Spotify sur ton téléphone, touche l'icône des appareils et choisis **Pa
 
 ![La page Statistiques](images/statistiques.png)
 
-La page **Statistiques** est dans le menu, juste au-dessus de Réglages. Choisis une période (7 jours, 30 jours, 12 mois ou tout) et tu obtiens :
+La page **Statistiques** est dans le menu, juste au-dessus de Réglages. Choisis une période (7 jours, 30 jours, 12 mois, tout, ou une année précise) et tu obtiens :
 
 - ton temps d'écoute, ton nombre d'écoutes et l'évolution par rapport à la période d'avant ;
-- un graphique du temps passé par jour, par semaine ou par mois ;
+- un graphique du temps passé par jour, par semaine, par mois ou par année ;
 - tes artistes, tes titres et tes albums les plus écoutés ;
 - les jours et les heures où tu écoutes le plus ;
 - ta série de jours d'affilée, ton record, le titre passé en boucle, tes découvertes et les titres zappés.
@@ -109,11 +110,28 @@ La page **Statistiques** est dans le menu, juste au-dessus de Réglages. Choisis
 
 - Une écoute compte à partir de 30 secondes, ou de la moitié du titre s'il est très court. En dessous, c'est un titre passé.
 - Sur ce PC, le temps est celui que tu as vraiment écouté : les pauses et les avances rapides ne comptent pas. Pour ce que tu écoutes ailleurs, il est estimé d'après l'historique de Spotify.
-- Les chiffres commencent quand tu installes Pa2Son. Spotify ne donne que tes 50 dernières écoutes : Pa2Son les reprend, puis complète régulièrement avec celles de ton téléphone. Si tu écoutes plus de 50 titres ailleurs sans ouvrir Pa2Son, les plus anciens manqueront.
+- Les chiffres commencent quand tu installes Pa2Son. Spotify ne donne que tes 50 dernières écoutes : Pa2Son les reprend, puis complète régulièrement avec celles de ton téléphone. Si tu écoutes plus de 50 titres ailleurs sans ouvrir Pa2Son, les plus anciens manqueront. Pour avoir aussi tes années passées, importe ton historique complet : c'est expliqué juste après.
 
 **Tes tops selon Spotify**
 
 En bas de la page, tu peux aussi voir tes artistes et titres préférés calculés par Spotify, sur 4 semaines, 6 mois ou 1 an. Si Pa2Son affiche un bouton **Autoriser**, clique dessus et accepte dans ton navigateur : c'est à faire une fois.
+
+### Retrouver toutes tes années d'écoute
+
+Spotify garde la liste de tout ce que tu as écouté depuis la création de ton compte, et te l'envoie si tu la demandes. Pa2Son sait lire ce fichier : tes statistiques couvrent alors toutes ces années, et tu peux les regarder année par année.
+
+1. Dans Pa2Son, ouvre **Statistiques** (ou **Réglages → Statistiques**) et clique sur **Demander à Spotify**. La page de confidentialité de ton compte s'ouvre dans ton navigateur.
+2. Dans la partie « Télécharger tes données », coche seulement **Historique de streaming étendu** et envoie la demande. Attention, « Données du compte » est un autre fichier, trop court pour Pa2Son.
+3. Spotify t'envoie un e-mail : confirme la demande.
+4. Attends le deuxième e-mail, qui te dit que le fichier est prêt. Ça peut prendre plusieurs jours, parfois plusieurs semaines.
+5. Télécharge le fichier ZIP, reviens dans Pa2Son et clique sur **Choisir le fichier**. Pas besoin de l'ouvrir avant.
+
+Bon à savoir :
+
+- Une écoute déjà comptée par Pa2Son n'est pas ajoutée une deuxième fois. Tu peux donc importer un fichier plus récent quand tu veux.
+- Le fichier de Spotify contient aussi des adresses IP, des pays et des noms d'appareils. Pa2Son ne les garde pas : il enregistre seulement la date, la durée, le titre, l'artiste et l'album. Les podcasts sont ignorés.
+- Ce fichier ne contient pas les pochettes. Pa2Son les demande à Spotify au fur et à mesure, pour les titres que tu regardes.
+- Chaque PC garde ses propres statistiques : pour les avoir sur un deuxième PC, importe le même fichier là-bas.
 
 Tout est gardé dans un fichier sur ton PC. Tu peux arrêter le comptage ou tout effacer dans **Réglages → Statistiques**.
 
@@ -162,7 +180,7 @@ Pour vérifier tout de suite : **Réglages → Mises à jour → Vérifier**. Le
 ## Vie privée
 
 - Pa2Son ne parle qu'à **Spotify**, et à **GitHub** pour les mises à jour. Il n'y a ni compte Pa2Son, ni publicité, ni mesure d'audience.
-- Tes **statistiques d'écoute** restent dans un fichier sur ton PC. Pa2Son ne les envoie à personne.
+- Tes **statistiques d'écoute** restent dans un fichier sur ton PC. Pa2Son ne les envoie à personne. L'historique que tu importes est lu sur ton PC, lui aussi.
 - Ta **connexion Spotify** reste sur ton PC, chiffrée par Windows. Tu tapes ton mot de passe sur le site de Spotify, jamais dans Pa2Son.
 - Tu peux retirer l'accès à tout moment depuis la page [Applications](https://www.spotify.com/account/apps/) de ton compte Spotify.
 
@@ -204,7 +222,15 @@ Ce sont des fichiers locaux, ajoutés depuis un ordinateur dans l'app Spotify. L
 <details>
 <summary><b>Mes statistiques sont vides ou incomplètes</b></summary>
 
-Elles commencent à l'installation de Pa2Son, et chaque PC garde les siennes. Vérifie aussi que **Réglages → Statistiques → Compter mes écoutes** est activé.
+Elles commencent à l'installation de Pa2Son, et chaque PC garde les siennes. Pour ajouter tes années passées, [importe ton historique Spotify](#retrouver-toutes-tes-années-découte). Vérifie aussi que **Réglages → Statistiques → Compter mes écoutes** est activé.
+</details>
+
+<details>
+<summary><b>L'import de mon historique ne marche pas</b></summary>
+
+- « C'est le petit export de Spotify » : tu as demandé « Données du compte ». Refais une demande en cochant **Historique de streaming étendu**.
+- « Ce fichier ZIP est abîmé ou incomplet » : le téléchargement s'est arrêté en route. Télécharge-le à nouveau depuis l'e-mail de Spotify.
+- « Aucune écoute dans ce fichier » : vérifie que tu as choisi le ZIP envoyé par Spotify.
 </details>
 
 <details>
