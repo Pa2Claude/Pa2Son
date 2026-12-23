@@ -166,8 +166,8 @@ Tu installes Voicemeeter plus tard ? Relance Pa2Son, ses réglages apparaîtront
 | Touche | Action |
 |---|---|
 | Touches multimédia (lecture, suivant, précédent) | Contrôlent Pa2Son partout, même fenêtre réduite |
-| <kbd>PageUp</kbd> | Titre suivant, depuis n'importe quelle app |
-| <kbd>PageDown</kbd> | Titre précédent, depuis n'importe quelle app |
+| <kbd>PageDown</kbd> | Titre suivant, depuis n'importe quelle app |
+| <kbd>PageUp</kbd> | Titre précédent, depuis n'importe quelle app |
 
 Tant que PageUp et PageDown sont pris par Pa2Son, ils ne font plus défiler les pages dans tes autres apps. Tu peux les libérer dans **Réglages → Raccourcis clavier**.
 
